@@ -33,6 +33,7 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
           <p className="small">เพื่อความปลอดภัย กรุณาติดต่อ Admin เพื่อยืนยันตัวตนและตั้งรหัสผ่านใหม่<br />{settings.admin_contact}</p>
         </details>
       </div>
+      <Link className="btn secondary block" href="/guide">คู่มือเข้าใช้งาน</Link>
       <p className="small muted" style={{ textAlign: 'center' }}><Link href="/admin/login">สำหรับผู้ดูแลระบบ</Link></p>
     </main>
   );

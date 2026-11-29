@@ -121,3 +121,31 @@ details summary{cursor:pointer;color:var(--brand)}
   .nav{width:100%;justify-content:space-between;gap:2px}
   .nav a,.nav button{padding:6px 8px;font-size:.88rem}
 }
+
+/* หน้าคู่มือเข้าใช้งาน (/guide) */
+.guide{max-width:720px;margin:0 auto;padding:16px 16px 48px;display:flex;flex-direction:column;gap:24px}
+.guide h2{margin:2px 0 0}
+.guide-toc{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.guide-toc a{display:inline-flex;gap:8px;align-items:center;padding:7px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--text)}
+.guide-toc a:hover{border-color:var(--brand);color:var(--brand);text-decoration:none}
+.guide-toc b{color:var(--brand)}
+.guide-sec{display:flex;flex-direction:column;gap:12px;scroll-margin-top:16px}
+.guide-eyebrow{font-size:.8rem;font-weight:600;letter-spacing:.05em;color:var(--brand)}
+.guide-steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;counter-reset:gs}
+.guide-steps>li{counter-increment:gs;position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 16px 16px 64px;display:flex;flex-direction:column;gap:8px}
+.guide-steps>li::before{content:counter(gs);position:absolute;left:16px;top:16px;width:34px;height:34px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700}
+.guide-steps h3{margin:4px 0 0}
+.guide-steps p{margin:0;color:var(--muted)}
+.guide .ui{font-weight:600;color:var(--text);background:var(--brand-l);padding:1px 8px;border-radius:6px;white-space:nowrap}
+.guide-mock{border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:12px;display:flex;flex-direction:column;gap:6px;max-width:360px}
+.guide-mock .lbl{font-size:.82rem;color:var(--muted)}
+.guide-mock .field{background:#fff;border:1px solid #d1d5db;border-radius:8px;padding:7px 11px;letter-spacing:.04em}
+.guide-mock .pin{display:flex;gap:6px;flex-wrap:wrap}
+.guide-mock .pin span{display:flex;flex-direction:column;align-items:center;gap:2px}
+.guide-mock .pin i{font-style:normal;font-size:1.35rem;font-weight:700;background:#fff;border:1px solid #d1d5db;border-radius:8px;width:42px;text-align:center}
+.guide-mock .pin small{font-size:.72rem;color:var(--muted)}
+.guide .slot.available{background:var(--ok-l);color:var(--ok);border-color:#b7e2c4}
+.guide .legend .slot{font-size:.85rem;padding:3px 10px}
+.guide-list{margin:0;padding-left:1.2em;color:var(--muted);display:flex;flex-direction:column;gap:4px}
+.guide-list strong{color:var(--text)}
+@media (max-width:480px){.guide-steps>li{padding-left:16px;padding-top:60px}}
